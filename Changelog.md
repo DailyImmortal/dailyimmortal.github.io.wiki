@@ -1,3 +1,6 @@
+## 27.06.2022
+- [#7](../../issues/7) New Feature: Zone Timers
+
 ## 15.06.2022
 - [#3](../../issues/3) New Feature: Completed tasks will be moved to the bottom of the section
 
