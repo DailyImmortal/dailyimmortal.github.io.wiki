@@ -1,4 +1,4 @@
-## 27.06.2022
+## 12.07.2022
 - [#9](../../dailyimmortal.github.io/issues/9) New Feature: Timezone for SEA
 
 ## 27.06.2022
