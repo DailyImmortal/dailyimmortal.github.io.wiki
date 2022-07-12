@@ -1,5 +1,5 @@
 ## 27.06.2022
-- [#9](../../issues/9) New Feature: Timezone for SEA
+- [#9](../../dailyimmortal.github.io/issues/9) New Feature: Timezone for SEA
 
 ## 27.06.2022
 - [#7](../../issues/7) New Feature: Zone Timers
