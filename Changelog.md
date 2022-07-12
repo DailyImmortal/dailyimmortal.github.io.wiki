@@ -1,5 +1,5 @@
 ## 27.06.2022
-- [#8](../../issues/8) New Feature: Timezone for SEA
+- [#9](../../issues/9) New Feature: Timezone for SEA
 
 ## 27.06.2022
 - [#7](../../issues/7) New Feature: Zone Timers
