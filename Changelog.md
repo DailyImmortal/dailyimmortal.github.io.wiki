@@ -1,3 +1,6 @@
+## 24.07.2022
+- Added Immortal Dailies
+
 ## 12.07.2022
 - [#9](../../dailyimmortal.github.io/issues/9) New Feature: Timezone for SEA
 
